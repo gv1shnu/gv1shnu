@@ -6,7 +6,7 @@ Welcome to my corner of GitHub.
 
 I'm **Vishnu** — I teach Computer Science, break things (ethically) as a Certified Ethical Hacker, and build the tools I would use. Avid gamer on the side.
 
-Most of my work lives where **databases, security, and a bit of AI** overlap.
+Most of my work lives where **databases, security, and a bit of AI** overlap. All my projects are live and repos have been made private.
 
 ## Tech I work with
 
