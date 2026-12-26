@@ -13,19 +13,44 @@ Most of my work is around **databases, backend systems and security**, with a bi
 ### [Dilli Khoj](https://www.vishnugandarapu.in/dilli-khoj/)
 A 3D game set in an overgrown, fictional Delhi, where you restore 20 lost archives by writing SQL. Practice queries run on PostgreSQL inside the browser, and submitted answers are graded on the server.
 
-`React` `TypeScript` `Three.js` `PostgreSQL` `Supabase`
+`React` `TypeScript` `Three.js` `PostgreSQL` `Supabase` · [Play](https://www.vishnugandarapu.in/dilli-khoj/) · [Code](https://github.com/gv1shnu/dilli-khoj)
 
-### [Nexus](https://nexus-lixx.onrender.com)
-A metasearch engine that sends one query to several sources at once, including Google, DuckDuckGo, Wikipedia and arXiv, then merges and ranks the results in a single feed.
+### [Nexus](https://www.vishnugandarapu.in/nexus/)
+A metasearch engine that sends one query to several sources at once, including DuckDuckGo, Wikipedia and arXiv, then merges and ranks the results in a single feed.
 
-`Node.js` `Express` `Python` `Docker`
+`Node.js` `Express` `Python` `Docker` · [Try it](https://www.vishnugandarapu.in/nexus/) · [Code](https://github.com/gv1shnu/nexus)
 
-### [Project BAY](https://project-bay-amber.vercel.app)
+### [Project BAY](https://www.vishnugandarapu.in/project-bay/)
 A social challenge app. You commit to a goal, friends stake virtual points that you won't do it, and you upload proof before the deadline. Disputes go to a jury of other users.
 
-`React` `TypeScript` `FastAPI` `PostgreSQL`
+`React` `TypeScript` `FastAPI` `PostgreSQL` · [Try it](https://www.vishnugandarapu.in/project-bay/) · [Code](https://github.com/gv1shnu/project-bay)
 
-**More:** [Battleground Telemetry](https://www.vishnugandarapu.in/battleground-telemetry/) · [Delhi NCR Air Quality](https://www.vishnugandarapu.in/aqi-viz/) · [txt2sql2txt](https://www.vishnugandarapu.in/txt2sql2txt/) · [all projects](https://www.vishnugandarapu.in/projects/)
+## More projects
+
+**Data and SQL**
+
+| Project | What it does | Links |
+| --- | --- | --- |
+| Battleground Telemetry | Streams synthetic battle-royale matches through Kafka and Flink into PostgreSQL and live Superset dashboards | [Showcase](https://www.vishnugandarapu.in/battleground-telemetry/) · [Code](https://github.com/gv1shnu/battleground-telemetry) |
+| txt2sql2txt | Turns plain English into SQL and back, and runs it on PostgreSQL in the browser | [Try it](https://www.vishnugandarapu.in/txt2sql2txt/) · [Code](https://github.com/gv1shnu/txt2sql2txt) |
+| Traffic Cause Investigator | Looks for the likely cause of a traffic jam in fixed-camera video, for a person to review | [Showcase](https://www.vishnugandarapu.in/tci/) · [Code](https://github.com/gv1shnu/tci) |
+
+**On your own computer**
+
+| Project | What it does | Links |
+| --- | --- | --- |
+| Finder | Finds and manages files when you type plain English, fully offline | [Code](https://github.com/gv1shnu/finder) |
+| Hourglass | An offline activity journal that shows where your screen time went | [Download](https://github.com/gv1shnu/hourglass/releases/latest) · [Code](https://github.com/gv1shnu/hourglass) |
+| Bumblebee | A macOS radio that builds replies from dialogue clips in your own media | [Download](https://github.com/gv1shnu/bumblebee/releases/latest) · [Code](https://github.com/gv1shnu/bumblebee) |
+
+**Just for fun**
+
+| Project | What it does | Links |
+| --- | --- | --- |
+| F1 racer | A multiplayer racing game in the browser, built with Three.js and WebSockets | [Play](https://www.vishnugandarapu.in/f1/) · [Code](https://github.com/gv1shnu/f1) |
+| Punchline | Adds timed meme reactions to your videos, right in the browser | [Try it](https://www.vishnugandarapu.in/punchline/) · [Code](https://github.com/gv1shnu/punchline) |
+
+Some demos run on free hosting, so the first load can take about a minute. The rest are on my [projects page](https://www.vishnugandarapu.in/projects/).
 
 ## Tech I work with
 
@@ -66,6 +91,10 @@ A social challenge app. You commit to a goal, friends stake virtual points that 
 ![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat&logo=docker&logoColor=white)
 ![Linux](https://img.shields.io/badge/-Linux-FCC624?style=flat&logo=linux&logoColor=black)
 ![LaTeX](https://img.shields.io/badge/-LaTeX-008080?style=flat&logo=latex&logoColor=white)
+
+## Find me
+
+[Website](https://www.vishnugandarapu.in/) · [Articles](https://www.vishnugandarapu.in/articles/) · [LinkedIn](https://www.linkedin.com/in/vishnu-gandarapu) · [Kaggle](https://www.kaggle.com/chaotickaggler)
 
 -----
 
