@@ -1,12 +1,17 @@
-## Yo!
+Welcome to my corner of GitHub. I'm **Vishnu**, a software engineer who teaches Computer Science.
 
-Welcome to my corner of GitHub.
+[Website](https://www.vishnugandarapu.in/) · [Articles](https://www.vishnugandarapu.in/articles/) · [LinkedIn](https://www.linkedin.com/in/vishnu-gandarapu) · [Kaggle](https://www.kaggle.com/chaotickaggler)
 
 ## About me
 
-I'm **Vishnu**, a software engineer who also teaches Computer Science. I build full-stack apps and data tools, break things (ethically) as a Certified Ethical Hacker, and make the tools I would use. Avid gamer on the side.
+I build full-stack apps and data tools, break things (ethically) as a Certified Ethical Hacker, and make the tools I would use. Avid gamer on the side.
 
-Most of my work is around **databases, backend systems and security**, with a bit of AI.
+Most of my work is around **databases, backend systems and security**, with a bit of AI. A few things I've done:
+
+- Built a [game telemetry pipeline](https://www.vishnugandarapu.in/battleground-telemetry/) that keeps up with a 100-player match at 106 ms p95 delay
+- Opened 200+ websites in real browsers to see what they load, and put the results in a [public dataset](https://www.kaggle.com/datasets/chaotickaggler/website-privacy-observations) that keeps growing
+- Cut manual handoffs by 60% with workflow apps at EXL
+- Now teaching at Rishihood University (Newton School of Technology)
 
 ## Featured projects
 
@@ -92,9 +97,11 @@ Some demos run on free hosting, so the first load can take about a minute. The r
 ![Linux](https://img.shields.io/badge/-Linux-FCC624?style=flat&logo=linux&logoColor=black)
 ![LaTeX](https://img.shields.io/badge/-LaTeX-008080?style=flat&logo=latex&logoColor=white)
 
-## Find me
+## On paper
 
-[Website](https://www.vishnugandarapu.in/) · [Articles](https://www.vishnugandarapu.in/articles/) · [LinkedIn](https://www.linkedin.com/in/vishnu-gandarapu) · [Kaggle](https://www.kaggle.com/chaotickaggler)
+**Studied at:** ABV-IIITM Gwalior (B.Tech. + M.Tech. in IT), and now BITS Pilani (M.Sc. in Data Science and AI, in progress)
+
+**Cleared:** Certified Ethical Hacker · UGC-NET CS (99.21 percentile) · GATE CS 2025 · HackerRank SQL Advanced
 
 -----
 
