@@ -102,7 +102,3 @@ Some demos run on free hosting, so the first load can take about a minute. The r
 **Studied at:** ABV-IIITM Gwalior (B.Tech. + M.Tech. in IT), and now BITS Pilani (M.Sc. in Data Science and AI, in progress)
 
 **Cleared:** Certified Ethical Hacker · UGC-NET CS (99.21 percentile) · GATE CS 2025 · HackerRank SQL Advanced
-
------
-
-![](https://komarev.com/ghpvc/?username=gv1shnu&label=VIEWS&color=green)
