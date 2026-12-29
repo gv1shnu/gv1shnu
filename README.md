@@ -59,6 +59,7 @@ A social challenge app. You commit to a goal, friends stake virtual points that 
 | Project | What it does | Links |
 | --- | --- | --- |
 | F1 racer | A multiplayer racing game in the browser, built with Three.js and WebSockets | [Play](https://www.vishnugandarapu.in/f1/) · [Code](https://github.com/gv1shnu/f1) |
+| Dino Hunt | A first-person game where two squads and a raptor pack fight over a nest of eggs, built with Unity | [Play](https://www.vishnugandarapu.in/dino-hunt/) · [Code](https://github.com/gv1shnu/dino-hunt) |
 | Punchline | Adds timed meme reactions to your videos, right in the browser | [Try it](https://www.vishnugandarapu.in/punchline/) · [Code](https://github.com/gv1shnu/punchline) |
 
 Some demos run on free hosting, so the first load can take about a minute. The rest are on my [projects page](https://www.vishnugandarapu.in/projects/).
